@@ -20,7 +20,7 @@ export default function FreelancerMenu({ active }) {
             <div className={active == "jobs" ? 'link active' : 'link'}>
                 <NavLink to={`/dashboard/helper/${id}/jobs`}><img src={services} alt="Jobs" />
                     <div className="linkHeader">
-                        My Jobs
+                        My Tasks
                     </div>
                 </NavLink>
             </div>

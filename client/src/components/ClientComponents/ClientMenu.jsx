@@ -21,7 +21,7 @@ export default function ClientMenu({ active }) {
                 <a href={`/dashboard/client/${id}/helpers`}>
                     <img src={freelancers} alt="Helpers" />
                     <div className="linkHeader">
-                        Helpers
+                        All Tasks
                     </div>
                 </a>
             </div>
@@ -29,7 +29,7 @@ export default function ClientMenu({ active }) {
                 <a href={`/dashboard/client/${id}/orders`}>
                     <img src={services} alt="Orders" />
                     <div className="linkHeader">
-                        My Orders
+                        My Tasks
                     </div>
                 </a>
             </div>

@@ -45,6 +45,14 @@ export default function Signup() {
     const handleSubmit = (e) => {
         e.preventDefault()
         let err = []
+        let selectedRole = role.current.value;
+
+        if (selectedRole === "helper") {
+            selectedRole = "client";
+        } else if (selectedRole === "client") {
+            selectedRole = "helper";
+        }
+
         let myForm = {
             name: (name.current.value).trim(),
             age: age.current.value,
@@ -52,8 +60,9 @@ export default function Signup() {
             username: (username.current.value).trim(),
             password: password.current.value,
             passwordConfirmation: passwordConfirmation.current.value,
-            role: role.current.value
-        }
+            role: selectedRole
+        };
+
         if (myForm.name == "" && myForm.age == "" && myForm.email == "" && myForm.username == "" && myForm.password == "" && myForm.passwordConfirmation == "" && myForm.role == "") {
             toast.error("Fill The Form");
         }
